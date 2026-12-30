@@ -1,7 +1,7 @@
 # User Behavior Analysis (MIRA Analytics)
 
 ## 1. Tài liệu & File dự án
-- Case Study (Notion online): [Xem tại đây](DÁN_LINK_NOTION_CỦA_BẠN)
+- Case Study (Notion online): (5https://app.notion.com/p/User-Behavior-Analysis-44665abd9f1a80ee8ba3cf03e8164750?source=copy_link)
 - File Power BI gốc (.pbix): MIRA Analytics.pbix
 - Báo cáo Dashboard (PDF): MIRA Analytics pbi.pdf
 - Báo cáo phân tích (PDF): User_Behavior_Analysis.pdf
